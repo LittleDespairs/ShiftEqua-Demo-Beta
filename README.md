@@ -2,24 +2,24 @@
 
 ShiftEqua is the new name of this scheduling application.
 
-Current release: **0.22.2** (`v0.22.2`), 2026-12-19 — manual preview.
+Current release: **0.22.3** (`v0.22.3`), 2026-12-19 — manual preview.
 
-- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/download/v0.22.2/ShiftEqua_Demo_Setup_0.22.2.exe)
-- [Release notes](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.2)
-- [SHA-256 checksums](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/download/v0.22.2/SHA256SUMS.txt)
+- [Download the Windows installer](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/download/v0.22.3/ShiftEqua_Demo_Setup_0.22.3.exe)
+- [Release notes](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/tag/v0.22.3)
+- [SHA-256 checksums](https://github.com/LittleDespairs/ShiftEqua-Demo-Beta/releases/download/v0.22.3/SHA256SUMS.txt)
 - [Historical release: 0.21.5](RELEASE_0.21.5.md)
 - [Normal and Demo downloads](https://download.shiftcare.co.il/)
 - [Employee portal](https://portal.shiftcare.co.il/login)
 
-To test local organization registration, use the [standard Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.2). Demo opens with sample data.
+To test employee invitations, use the [standard Windows installer](https://github.com/LittleDespairs/ShiftEqua-Releases/releases/tag/v0.22.3). Demo opens with sample data.
 
-The release also includes `ShiftCare_Demo_Setup_0.22.2.exe` as a compatibility filename for older clients. It contains the same installer as the canonical ShiftEqua download. Historical release notes and checksums remain unchanged.
+The release also includes `ShiftCare_Demo_Setup_0.22.3.exe` as a compatibility filename for older clients. It contains the same installer as the canonical ShiftEqua download. Historical release notes and checksums remain unchanged.
 
 This repository distributes Windows installers and release metadata. Current application source code is maintained in a private repository and is not included in this release snapshot. Historical commits and releases are preserved.
 
-The 0.22.2 Demo installer is **not Authenticode-signed** and is installed manually. Windows may show an unknown publisher warning. The Demo is intended for feature walkthroughs, with sample data and product limits, rather than production scheduling.
+The 0.22.3 Demo installer is **not Authenticode-signed** and is installed manually. Windows may show an unknown publisher warning. The Demo is intended for feature walkthroughs, with sample data and product limits, rather than production scheduling.
 
-Automatic update installation, cloud synchronization, backups and commercial activation are disabled in Demo. The standard 0.22.2 build also has no configured updater certificate pin or license issuer public key, so new commercial offline activation and automatic update installation remain unavailable there. Existing cloud legacy entitlements and trials in the standard product remain supported.
+Automatic update installation, cloud synchronization, backups and commercial activation are disabled in Demo. The standard 0.22.3 build also has no configured updater certificate pin or license issuer public key, so new commercial offline activation and automatic update installation remain unavailable there. Existing cloud legacy entitlements and trials in the standard product remain supported.
 
 Version 0.22.0 introduces the ShiftEqua name while preserving existing data locations, license formats and update compatibility. Publishing Windows installers and deploying the cloud backend are separate operations.
 
