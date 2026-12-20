@@ -1,1 +1,3 @@
+be4b82cb255e6baff421c7f36842d9c354efe505432b85a8fd5292a55e24fc46  ShiftEqua_Demo_Setup_0.22.4-beta.exe
+be4b82cb255e6baff421c7f36842d9c354efe505432b85a8fd5292a55e24fc46  ShiftCare_Demo_Setup_0.22.4-beta.exe
 7039eb0792f7bea2232bf5f87c76f1678de68862ecbb5872e37859dd633d1886  ShiftCare_Demo_Setup_0.21.5.exe
